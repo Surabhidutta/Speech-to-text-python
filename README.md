@@ -7,7 +7,22 @@ This is a simple Python application that converts speech audio into text using t
 - Beginner-friendly Python project
 - Uses Google Speech Recognition API
 
+##Author
+
+Surabhi Dutta
+##Add topics:
+
+
+python
+speech-recognition
+ai
+machine-learning
+beginner-project
+
 ## Installation
 
 ```bash
 pip install SpeechRecognition
+
+
+
